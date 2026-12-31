@@ -4,9 +4,12 @@
   "description": "",
   "main": "script.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "vite",
     "api-local": "json-server --watch backend/videos.json",
+    "build": "vite build",
+    "preview": "vite preview",
+    "build:watch": "vite build --watch",
+    "test": "echo \"Error: no test specified\" && exit 1",
     "lint": "eslint ."
   },
   "author": "",
