@@ -10,12 +10,6 @@ Aplicação web de vídeos inspirada em plataformas de compartilhamento de conte
   width="100%"
 />
 
-## Demonstração
-
-**[Acessar aplicação](https://nodejs-vidflow-vite-rouge.vercel.app/)**
-
-**[Repositório no GitHub](https://github.com/pedrosilvape/vidflow-vite)**
-
 ## Funcionalidades
 
 - Listagem dinâmica de vídeos.
